@@ -1,0 +1,25 @@
+TaskTrackerMVC/
+│
+├── Controllers/
+│   └── TasksController.cs
+│
+├── Models/
+│   └── TaskItem.cs
+│
+├── Data/
+│   └── TaskDbContext.cs
+│
+├── Views/
+│   └── Tasks/
+│       ├── Index.cshtml
+│       ├── Create.cshtml
+│       ├── Edit.cshtml
+│       └── Delete.cshtml
+│
+├── wwwroot/
+│   └── css/
+│       └── style.css
+│
+├── Program.cs
+├── appsettings.json
+└── README.md
